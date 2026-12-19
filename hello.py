@@ -12,3 +12,5 @@ def get_user(id):
     query = "SELECT * FROM users WHERE id = " + id
     return query
 # test
+def read_file(name):
+    return open("/data/" + name).read()
