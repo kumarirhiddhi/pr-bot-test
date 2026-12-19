@@ -14,3 +14,5 @@ def get_user(id):
 # test
 def read_file(name):
     return open("/data/" + name).read()
+def delete_user(db, user_id):
+    db.execute(f"DELETE FROM users WHERE id = {user_id}")
